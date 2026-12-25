@@ -1,4 +1,16 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ca",
+      "destination": "/notice-desk",
+      "permanent": false
+    },
+    {
+      "source": "/hr",
+      "destination": "/code-ready",
+      "permanent": false
+    }
+  ]
 }
