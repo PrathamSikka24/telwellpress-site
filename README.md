@@ -40,11 +40,11 @@ Namecheap › Domain List › Manage › Redirect Email › Add forwarder: `cont
 This receives mail only. Replies from Gmail show your Gmail address.
 
 ## Razorpay
-1. Sign up as **Unregistered**, with your PAN and the mobile number linked to your CKYC. Website: https://telwellpress.com
+1. Sign up as **Unregistered**, with your PAN and the mobile number linked to your CKYC. Website: https://www.telwellpress.com
 2. After activation, create two Payment Pages: Notice Desk – Founding Edition (₹699) and Code-Ready – Founding Edition (₹499).
    Fields: name, email, phone, firm name, GSTIN (optional).
 3. Page Settings › Action after Success Payment › Redirect to your website:
-   `https://telwellpress.com/thank-you-ca` and `https://telwellpress.com/thank-you-hr`.
+   `https://www.telwellpress.com/thank-you-ca` and `https://www.telwellpress.com/thank-you-hr`.
 4. Also add your Pixel ID in each Payment Page's Facebook Pixel setting (catches UPI buyers who close the app before the redirect).
 
 ## Known limits
