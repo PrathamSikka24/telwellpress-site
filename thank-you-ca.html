@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Payment received · Notice Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+<!-- Meta Pixel: replace YOUR_PIXEL_ID (2 places) with your Pixel ID from Meta Events Manager -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'YOUR_PIXEL_ID');
+fbq('track', 'PageView');
+// Count the purchase once per browser, so a refresh or a second visit is not counted again
+try {
+  if (!localStorage.getItem('nd_purchase_tracked')) {
+    fbq('track', 'Purchase', { value: 699, currency: 'INR', content_name: 'Notice Desk founding edition' });
+    localStorage.setItem('nd_purchase_tracked', '1');
+  }
+} catch (e) {
+  fbq('track', 'Purchase', { value: 699, currency: 'INR', content_name: 'Notice Desk founding edition' });
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"></noscript>
+<!-- Microsoft Clarity: paste your Clarity tracking code here -->
+</head>
+<body>
+<header class="top"><div class="in"><div class="mark">N</div><div class="brand">Notice Desk</div></div></header>
+<main>
+<p class="eyebrow">Payment received</p>
+<h1>Thank you. Your founding edition is reserved.</h1>
+<p>You will get a payment receipt from Razorpay by email in a few minutes. Keep it: your payment ID is your order number.</p>
+
+<div class="card">
+<h2>What happens next</h2>
+<ol class="steps">
+<li><span class="num">1</span><span><strong>Today:</strong> your place is booked at ₹699.</span></li>
+<li><span class="num">2</span><span><strong>By 15 January 2027:</strong> we email the complete kit to the email you paid with. It comes as a Google Drive link with Word, Excel and PDF files.</span></li>
+<li><span class="num">3</span><span><strong>Until 31 March 2027:</strong> you get free updates by email.</span></li>
+</ol>
+</div>
+
+<p class="note">If we do not deliver by 15 January 2027, you get a full refund. After delivery, you can ask for a refund within 7 days, no questions asked. <a href="/refund">Refund policy</a></p>
+
+<h2>Questions?</h2>
+<p>Write to <a href="mailto:contact@telwellpress.com">contact@telwellpress.com</a> with your payment ID. We reply within 2 working days.</p>
+</main>
+<footer><div class="in"><span>© 2026 Telwell Press</span><nav><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refund">Refunds</a><a href="/delivery">Delivery</a><a href="/contact">Contact</a></nav></div></footer>
+</body>
+</html>
